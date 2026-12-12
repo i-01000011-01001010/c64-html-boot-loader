@@ -38,6 +38,14 @@ someone's seen the boot sequence, they never have to sit through it again,
 their bookmark skips straight to the content. Worth setting up the same way
 if you're using this for a page people will revisit.
 
+## Reboot button
+
+`index.html` includes a `↻ REBOOT` button (a plain link to `boot.html`) so
+visitors can replay the boot sequence whenever they like. To use it on your
+own page, copy the `<a class="reboot">` element and the `.reboot` CSS rules
+from `index.html` into your real page. If you renamed `boot.html`, update the
+`href` to match. Delete the element if you'd rather not offer it.
+
 ## Customizing further
 
 - **Colors** live in three CSS custom properties at the top of `boot.html`

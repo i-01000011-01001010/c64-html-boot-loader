@@ -19,6 +19,26 @@
       box-sizing: border-box;
     }
     p { max-width: 50ch; line-height: 1.5; }
+
+    /* Reboot button: sends the visitor back through the boot sequence. */
+    .reboot {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      padding: 6px 12px;
+      font: inherit;
+      font-size: 14px;
+      color: #7b7bff;
+      background: transparent;
+      border: 2px solid #7b7bff;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .reboot:hover, .reboot:focus-visible {
+      color: #2a2a8a;
+      background: #7b7bff;
+      outline: none;
+    }
   </style>
 </head>
 <body>
@@ -27,5 +47,8 @@
     Replace this file with your real site, or change <code>TARGET_URL</code>
     in boot.js to point somewhere else entirely.
   </p>
+
+  <!-- Reboot button: change the href if your boot page has a different name. -->
+  <a class="reboot" href="boot.html" title="Run the boot sequence again">&#8635; REBOOT</a>
 </body>
 </html>
